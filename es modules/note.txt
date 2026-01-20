@@ -1,0 +1,9 @@
+code in modules runs in strict mode 
+
+module loading is aynchronous 
+means how the runtime loads and links modules
+
+
+standardised everywhere ny ecmascript , its the official modules system ,part of official modern js 
+in node.js 
+you can use the .mjs extension or you can make the change in package.json file {"type:"module}

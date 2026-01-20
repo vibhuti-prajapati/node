@@ -1,0 +1,17 @@
+module loading synchronous 
+    Node hits require("fs")
+    Node stops execution
+    It finds the module
+    Reads it from disk (if not cached)
+    Executes the module top-to-bottom
+    Returns module.exports
+    Only then does original module runs
+
+uses module object  and require fucntion
+the require function can be called anywhere ,if statements, loops, functions
+it changes the execution order which is only resolved in runtime by node 
+
+was made by node.js 
+still a default in node.js
+
+code of modules runs non strict mode 
